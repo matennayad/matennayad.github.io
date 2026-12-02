@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pb-direct/admin/
+
+Sitemap: https://matennayad.github.io/pb-direct/sitemap.xml
